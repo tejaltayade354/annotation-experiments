@@ -1,0 +1,22 @@
+{
+  "method": "manual-brush",
+  "score": 1.0,
+  "inference_seconds": 0.0,
+  "metadata": {
+    "format": "2D image",
+    "volume_shape": [
+      299,
+      299
+    ],
+    "slice_count": 1,
+    "slice_index": 0,
+    "window": "ct-soft-tissue",
+    "height": 299,
+    "width": 299
+  },
+  "ground_truth": null,
+  "source_image": "COVID-1.png",
+  "mask_png": "mask.png",
+  "mask_npy": "mask.npy",
+  "overlay": "overlay.png"
+}

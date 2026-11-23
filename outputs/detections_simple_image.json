@@ -1,0 +1,56 @@
+{
+    "model": "rtdetr-l.pt",
+    "input_image": "simple_image.jpg",
+    "confidence_threshold": 0.35,
+    "total_detections": 4,
+    "detections": [
+        {
+            "detection_id": 1,
+            "class_id": 41,
+            "class_name": "cup",
+            "confidence": 0.9666,
+            "bbox_xyxy": [
+                829.0,
+                463.96,
+                1092.78,
+                660.9
+            ]
+        },
+        {
+            "detection_id": 2,
+            "class_id": 47,
+            "class_name": "apple",
+            "confidence": 0.9535,
+            "bbox_xyxy": [
+                202.08,
+                458.81,
+                379.57,
+                653.93
+            ]
+        },
+        {
+            "detection_id": 3,
+            "class_id": 46,
+            "class_name": "banana",
+            "confidence": 0.9488,
+            "bbox_xyxy": [
+                449.83,
+                566.02,
+                782.83,
+                659.3
+            ]
+        },
+        {
+            "detection_id": 4,
+            "class_id": 60,
+            "class_name": "dining table",
+            "confidence": 0.928,
+            "bbox_xyxy": [
+                0.07,
+                482.6,
+                1199.94,
+                883.82
+            ]
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+source_image,slice_index,window,score,inference_seconds,dice,iou,mask,overlay
+brain_mri_slice.png,0,percentile,0.7747,3.3118,0.5266,0.3574,medical-2d/outputs/brain_mri_slice_slice0_mask.png,medical-2d/outputs/brain_mri_slice_slice0_overlay.png
+brain_mri_slice.png,0,percentile,0.9525,2.7215,0.9879,0.9762,medical-2d/outputs/brain_mri_slice_slice0_mask.png,medical-2d/outputs/brain_mri_slice_slice0_overlay.png
+chest_ct_slice.png,0,ct-lung,0.9523,2.9956,0.9545,0.9130,medical-2d/outputs/chest_ct_slice_slice0_mask.png,medical-2d/outputs/chest_ct_slice_slice0_overlay.png
+brain_mri_volume.nii.gz,8,percentile,0.9525,2.8102,0.9879,0.9762,medical-2d/outputs/brain_mri_volume.nii_slice8_mask.png,medical-2d/outputs/brain_mri_volume.nii_slice8_overlay.png
+COVID-1.png,0,percentile,0.6747002005577087,3.5356868769995344,0.6188726808798438,0.44809241864399235,/mnt/c/Users/Tejal/CDAC/annotation-experiments/sam2-monai-experiment/medical-2d/outputs/COVID-1_slice0_mask.png,/mnt/c/Users/Tejal/CDAC/annotation-experiments/sam2-monai-experiment/medical-2d/outputs/COVID-1_slice0_overlay.png

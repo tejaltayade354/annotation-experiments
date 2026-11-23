@@ -1,0 +1,5 @@
+Airplane
+Car
+Dog
+Female
+Male

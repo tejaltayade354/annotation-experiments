@@ -1,0 +1,5 @@
+{
+  "model_path": "yolo11n.pt",
+  "score_threshold": 0.25
+}
+

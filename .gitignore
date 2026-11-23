@@ -1,0 +1,46 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+sam2_venv/
+
+# Node.js dependencies & builds
+node_modules/
+dist/
+build/
+.npm/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Model checkpoints & large weights (exceeds GitHub 100MB limit)
+*.pt
+*.pth
+*.onnx
+*.bin
+*.tar.gz
+*.zip
+sam2-monai-experiment/checkpoints/
+
+# Temporary files & logs
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.env.local
+.env.*.local
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated batch output datasets (large test runs)
+sam2-monai-experiment/medical-2d/outputs/datasets/
+sam2-monai-experiment/general-2d/outputs/
+

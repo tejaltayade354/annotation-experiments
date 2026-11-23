@@ -1,0 +1,29 @@
+# Git ignore rules for sam2-monai-experiment
+
+# Large model checkpoints and weights
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# React dependencies and production build
+web/node_modules/
+web/dist/
+
+# Outputs (optional / large generated mask arrays)
+# Keep directory structure but ignore large files if desired
+# general-2d/outputs/*.npy
+# medical-2d/outputs/*.npy
+outputs/ui/
